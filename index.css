@@ -64,10 +64,12 @@ body {
 
 .bottom {
     position: absolute;
-    width: 100%;
+    width: 66%;
+    right: 16%;
     display: flex;
     justify-content: center;
-    top: 95%;
+    align-items: center;
+    bottom: 2%;
     color: white;
     font-size: 2rem;
     font-weight: bold;
