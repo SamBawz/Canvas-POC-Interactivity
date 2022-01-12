@@ -1,4 +1,4 @@
-import sansImage from "/canvaspoc-interactivity/img/sans.js";
+import sansImage from "../canvaspoc-interactivity/img/sans.js";
 let pixelImage = new Image();
 pixelImage.src = sansImage.src;
 
